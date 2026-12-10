@@ -1,0 +1,137 @@
+:root {
+  --ton: 033;
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-acik: hsl(var(--ton) 50% 95%);
+  --kenar: hsl(var(--ton) 25% 82%);
+  --arka-plan: #f8fafc;
+  --kart-arka: #ffffff;
+  --metin: #1e293b;
+  --ikincil-metin: #475569;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: var(--metin);
+  background-color: var(--arka-plan);
+}
+
+header,
+main,
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 2px solid var(--ana);
+  background-color: var(--kart-arka);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--ana);
+  margin-top: 0;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: var(--ana);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: var(--ana-acik);
+}
+
+section {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenar);
+  border-radius: 10px;
+}
+
+#basvuru {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 520px;
+}
+
+#basvuru label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+#basvuru input:not([type="checkbox"]),
+#basvuru select {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--kenar);
+  border-radius: 6px;
+  font: inherit;
+}
+
+#basvuru input:focus,
+#basvuru select:focus {
+  outline: 2px solid var(--ana);
+  border-color: var(--ana);
+}
+
+#basvuru div:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+#basvuru div:has(input[type="checkbox"]) label {
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+button {
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.1rem;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.92);
+}
+
+#basvuru-ileti {
+  color: var(--ana);
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  color: var(--ikincil-metin);
+  border-top: 1px solid var(--kenar);
+  margin-top: 2rem;
+}
