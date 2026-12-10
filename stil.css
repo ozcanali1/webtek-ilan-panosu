@@ -134,4 +134,21 @@ footer {
   color: var(--ikincil-metin);
   border-top: 1px solid var(--kenar);
   margin-top: 2rem;
+}#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+#ilanlar li {
+  background-color: var(--arka-plan);
+  border: 1px solid var(--kenar);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
 }
