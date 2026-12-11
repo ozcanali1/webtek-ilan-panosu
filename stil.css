@@ -171,4 +171,43 @@ footer {
   border: 1px solid var(--kenar);
   border-radius: 6px;
   font: inherit;
+}.liste-dugme {
+  margin-top: auto;
+}
+
+.liste-dugme.eklendi {
+  background-color: var(--ana-acik);
+  color: var(--ana);
+  border: 1px solid var(--ana);
+}
+
+#kayitli-liste {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+#kayitli-liste li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  background-color: var(--arka-plan);
+  border: 1px solid var(--kenar);
+  border-radius: 8px;
+}
+
+.cikar-dugme {
+  background-color: transparent;
+  color: var(--ana);
+  border: 1px solid var(--kenar);
+  padding: 0.35rem 0.75rem;
+}
+
+.cikar-dugme:hover {
+  background-color: var(--ana-acik);
 }
