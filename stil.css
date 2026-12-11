@@ -151,4 +151,24 @@ footer {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+}.suzgec-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.suzgec-cubugu label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.suzgec-cubugu select,
+.suzgec-cubugu input {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--kenar);
+  border-radius: 6px;
+  font: inherit;
 }
